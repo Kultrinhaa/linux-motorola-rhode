@@ -164,17 +164,17 @@ index 000000000..8fce03f3e
 +
 +unevaluatedProperties: false
 diff --git a/arch/arm64/boot/dts/qcom/Makefile b/arch/arm64/boot/dts/qcom/Makefile
-index 93c8335b6..3a5ce0244 100644
+index 6f33c4e2f..78b8da594 100644
 --- a/arch/arm64/boot/dts/qcom/Makefile
 +++ b/arch/arm64/boot/dts/qcom/Makefile
-@@ -343,6 +343,7 @@ dtb-$(CONFIG_ARCH_QCOM)     += sm6125-xiaomi-ginkgo.dtb
- dtb-$(CONFIG_ARCH_QCOM)        += sm6125-xiaomi-laurel-sprout.dtb
- dtb-$(CONFIG_ARCH_QCOM)        += sm6125-xiaomi-willow.dtb
- dtb-$(CONFIG_ARCH_QCOM)        += sm6225-samsung-a23.dtb
-+dtb-$(CONFIG_ARCH_QCOM)        += sm6225-motorola-rhode.dtb
- dtb-$(CONFIG_ARCH_QCOM)        += sm6225-xiaomi-spes-sm5602.dtb sm6225-xiaomi-spesn.dtb
- dtb-$(CONFIG_ARCH_QCOM)        += sm6350-sony-xperia-lena-pdx213.dtb
- dtb-$(CONFIG_ARCH_QCOM)        += sm6375-sony-xperia-murray-pdx225.dtb
+@@ -342,6 +342,7 @@ dtb-$(CONFIG_ARCH_QCOM)	+= sm6125-sony-xperia-seine-pdx201.dtb
+ dtb-$(CONFIG_ARCH_QCOM)	+= sm6125-xiaomi-ginkgo.dtb
+ dtb-$(CONFIG_ARCH_QCOM)	+= sm6125-xiaomi-laurel-sprout.dtb
+ dtb-$(CONFIG_ARCH_QCOM)	+= sm6125-xiaomi-willow.dtb
++dtb-$(CONFIG_ARCH_QCOM)	+= sm6225-motorola-rhode.dtb
+ dtb-$(CONFIG_ARCH_QCOM)	+= sm6350-sony-xperia-lena-pdx213.dtb
+ dtb-$(CONFIG_ARCH_QCOM)	+= sm6375-sony-xperia-murray-pdx225.dtb
+ dtb-$(CONFIG_ARCH_QCOM)	+= sm7125-xiaomi-curtana.dtb
 diff --git a/arch/arm64/boot/dts/qcom/sm6225-motorola-rhode.dts b/arch/arm64/boot/dts/qcom/sm6225-motorola-rhode.dts
 new file mode 100644
 index 000000000..9bbdd042f
